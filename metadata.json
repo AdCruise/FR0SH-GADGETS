@@ -1,0 +1,6 @@
+{
+  "name": "Frosh Gadgets",
+  "description": "Nigeria's trusted store for LiFePO4 Portable Power Stations, Solar Panels, Brand New & Used Smartphones, Laptops, Accessories, and Inverter Home Appliances with Pay Small-Small.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
